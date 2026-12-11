@@ -1,0 +1,17 @@
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/AiServiceIntegrationTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/AiServiceUnreachableTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ApiSmokeTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/BlindArbiterIsolationTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ClaimJournalTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/DemoClaimTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ExtractionAccuracyTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/HoldoutAndSensitivityTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/PerturbationTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/PortalEndpointsTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/SyntheticCasesTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/agents/ExtractionAndCitationTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/agents/UnwitnessedMarkerTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ai/AiServiceClientAccess.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ai/SvgGeometryDamageAnalyzerTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/ai/VisionServiceDamageAnalyzerTest.java
+/home/abdnahal/2agents/backend/src/test/java/com/hackshield/vericlaim/orchestration/AiServiceCrossCheckTest.java
